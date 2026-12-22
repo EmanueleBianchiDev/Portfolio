@@ -299,7 +299,7 @@ a { color: inherit; }
 .code-bar .tdot.r { background: #ff5f57; } .code-bar .tdot.y { background: #febc2e; } .code-bar .tdot.g { background: #28c840; }
 .code-bar .file { margin-left: 10px; font-family: var(--font-mono); font-size: .8rem; color: #8fb0d0; }
 .code-body {
-  padding: 24px 26px 28px; font-family: var(--font-mono);
+  padding: 24px 26px 44px; font-family: var(--font-mono);
   font-size: .92rem; line-height: 1.85; color: #d7e7f7;
   overflow-x: auto; white-space: pre;
 }
@@ -311,7 +311,7 @@ a { color: inherit; }
 .code-body .pun { color: #89a9c6; }
 
 .logo-card {
-  position: absolute; right: -14px; bottom: -42px; width: 172px;
+  position: absolute; right: -10px; bottom: -66px; width: 150px;
   background: #fff; border-radius: 20px; padding: 10px;
   box-shadow: 0 28px 60px rgba(0, 0, 0, .45);
   transform: rotate(4deg);
@@ -754,7 +754,7 @@ body:not(.dark-mode) .check-list li i { color: #0aa87a; }
   .hero-stats { flex-wrap: wrap; gap: 22px; }
   .hero-stat { padding-right: 22px; margin-right: 0; }
   .hero-stat:last-child { border-right: none; }
-  .logo-card { width: 132px; right: 0; bottom: -52px; }
+  .logo-card { width: 124px; right: 0; bottom: -60px; }
   .chip-float.b { left: -4px; }
   .code-body { font-size: .72rem; padding: 18px; }
   .card, .project-body { padding: 26px 24px; }
